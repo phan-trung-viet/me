@@ -11,4 +11,7 @@ Vo Thi Hong Nhung
 Tran Duc Vinh  
 Tran Duc Tien  
 Le Huu Minh Duc  
-Le Huu Minh Tri
+Le Huu Minh Tri  
+
+bit.ly/phan-trung-viet  
+bit.ly/cong-an-viec-lam  
