@@ -18,4 +18,4 @@ bit.ly/phan-trung-viet
 bit.ly/cong-an-viec-lam  
 
 News diary  
-https://app.notion.com/p/bit-ly-phan-trung-viet-430ae7baaa5c80249d67e8d02e21866b
+https://developing-uranium-17b.notion.site/bit-ly-phan-trung-viet-430ae7baaa5c80249d67e8d02e21866b?source=copy_link
